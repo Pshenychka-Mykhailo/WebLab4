@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package BinanceStream;
+
+message SubscribeRequest {
+    repeated string symbols = 1;
+}
+
+message PriceUpdate {
+    string symbol = 1;
+    string price = 2;
+}
+
+message WsMessage {
+    oneof content {
+        SubscribeRequest subscribe = 1;
+        PriceUpdate update = 2;
+    }
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/WebLab3.props" />
+</Project>

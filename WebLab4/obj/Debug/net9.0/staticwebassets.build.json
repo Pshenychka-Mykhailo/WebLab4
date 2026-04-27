@@ -1,0 +1,1145 @@
+{
+  "Version": 1,
+  "Hash": "wGka1zP/gelrAe6Z9wVs5W5E8kir02vJU1t8cxuhvkY=",
+  "Source": "WebLab3",
+  "BasePath": "_content/WebLab3",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "WebLab3/wwwroot",
+      "Source": "WebLab3",
+      "ContentRoot": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/",
+      "BasePath": "_content/WebLab3",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/kgodjadgxj-pwmqewswje.gz",
+      "SourceId": "WebLab3",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/WebLab3",
+      "RelativePath": "style#[.{fingerprint=pwmqewswje}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "8o6u9481f1",
+      "Integrity": "uInPWPJ8oiGF/hjCeDLzQlNQaRJ4EuDKCGXAAiui1cU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/style.css"
+    },
+    {
+      "Identity": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/mrjmrpk6jh-jvun5pqptg.gz",
+      "SourceId": "WebLab3",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/WebLab3",
+      "RelativePath": "index#[.{fingerprint=jvun5pqptg}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "0qrr2l0ys0",
+      "Integrity": "GPsm4XCFg0Nyal8lLCEjPopic8gqIguqp9JptCroF6g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/index.html"
+    },
+    {
+      "Identity": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/wybh17yenv-pikmekbgul.gz",
+      "SourceId": "WebLab3",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/WebLab3",
+      "RelativePath": "script#[.{fingerprint=pikmekbgul}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/script.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "z8l21ifi8u",
+      "Integrity": "E3GthgTI2Yh9tzxIeXINTubigevUiEIfTE+U8pUfmcs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/script.js"
+    },
+    {
+      "Identity": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/index.html",
+      "SourceId": "WebLab3",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/",
+      "BasePath": "_content/WebLab3",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jvun5pqptg",
+      "Integrity": "8fpLflP3Sq6Yf5O4+q/PuZQz15k4rKSgFzvM0UQEy3A=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    },
+    {
+      "Identity": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/messages.proto",
+      "SourceId": "WebLab3",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/",
+      "BasePath": "_content/WebLab3",
+      "RelativePath": "messages#[.{fingerprint}]?.proto",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "k1cwhr6ome",
+      "Integrity": "CJ73hxMjJ8PYCcTmPuCpfvwLEp3caILgDIlVDBUlkpI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/messages.proto"
+    },
+    {
+      "Identity": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/script.js",
+      "SourceId": "WebLab3",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/",
+      "BasePath": "_content/WebLab3",
+      "RelativePath": "script#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pikmekbgul",
+      "Integrity": "n6Bo6aNXFO2CfJrTXFiwX7szIr+2cRVI0LJCmOVb+zM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/script.js"
+    },
+    {
+      "Identity": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/style.css",
+      "SourceId": "WebLab3",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/",
+      "BasePath": "_content/WebLab3",
+      "RelativePath": "style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pwmqewswje",
+      "Integrity": "eQQnFIuH+CwxLANkNIdyzoZmHufu6dWqbyw2BI6e/kw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/style.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.html",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/mrjmrpk6jh-jvun5pqptg.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001216545012"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "821"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GPsm4XCFg0Nyal8lLCEjPopic8gqIguqp9JptCroF6g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"8fpLflP3Sq6Yf5O4+q/PuZQz15k4rKSgFzvM0UQEy3A=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8fpLflP3Sq6Yf5O4+q/PuZQz15k4rKSgFzvM0UQEy3A="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2328"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8fpLflP3Sq6Yf5O4+q/PuZQz15k4rKSgFzvM0UQEy3A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8fpLflP3Sq6Yf5O4+q/PuZQz15k4rKSgFzvM0UQEy3A="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/mrjmrpk6jh-jvun5pqptg.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "821"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GPsm4XCFg0Nyal8lLCEjPopic8gqIguqp9JptCroF6g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GPsm4XCFg0Nyal8lLCEjPopic8gqIguqp9JptCroF6g="
+        }
+      ]
+    },
+    {
+      "Route": "index.jvun5pqptg.html",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/mrjmrpk6jh-jvun5pqptg.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001216545012"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "821"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GPsm4XCFg0Nyal8lLCEjPopic8gqIguqp9JptCroF6g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"8fpLflP3Sq6Yf5O4+q/PuZQz15k4rKSgFzvM0UQEy3A=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jvun5pqptg"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8fpLflP3Sq6Yf5O4+q/PuZQz15k4rKSgFzvM0UQEy3A="
+        }
+      ]
+    },
+    {
+      "Route": "index.jvun5pqptg.html",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2328"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8fpLflP3Sq6Yf5O4+q/PuZQz15k4rKSgFzvM0UQEy3A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jvun5pqptg"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8fpLflP3Sq6Yf5O4+q/PuZQz15k4rKSgFzvM0UQEy3A="
+        }
+      ]
+    },
+    {
+      "Route": "index.jvun5pqptg.html.gz",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/mrjmrpk6jh-jvun5pqptg.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "821"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GPsm4XCFg0Nyal8lLCEjPopic8gqIguqp9JptCroF6g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jvun5pqptg"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GPsm4XCFg0Nyal8lLCEjPopic8gqIguqp9JptCroF6g="
+        }
+      ]
+    },
+    {
+      "Route": "messages.k1cwhr6ome.proto",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/messages.proto",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "297"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/octet-stream"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CJ73hxMjJ8PYCcTmPuCpfvwLEp3caILgDIlVDBUlkpI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "k1cwhr6ome"
+        },
+        {
+          "Name": "label",
+          "Value": "messages.proto"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CJ73hxMjJ8PYCcTmPuCpfvwLEp3caILgDIlVDBUlkpI="
+        }
+      ]
+    },
+    {
+      "Route": "messages.proto",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/messages.proto",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "297"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/octet-stream"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CJ73hxMjJ8PYCcTmPuCpfvwLEp3caILgDIlVDBUlkpI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CJ73hxMjJ8PYCcTmPuCpfvwLEp3caILgDIlVDBUlkpI="
+        }
+      ]
+    },
+    {
+      "Route": "script.js",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/wybh17yenv-pikmekbgul.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000826446281"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1209"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E3GthgTI2Yh9tzxIeXINTubigevUiEIfTE+U8pUfmcs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"n6Bo6aNXFO2CfJrTXFiwX7szIr+2cRVI0LJCmOVb+zM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-n6Bo6aNXFO2CfJrTXFiwX7szIr+2cRVI0LJCmOVb+zM="
+        }
+      ]
+    },
+    {
+      "Route": "script.js",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3459"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n6Bo6aNXFO2CfJrTXFiwX7szIr+2cRVI0LJCmOVb+zM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-n6Bo6aNXFO2CfJrTXFiwX7szIr+2cRVI0LJCmOVb+zM="
+        }
+      ]
+    },
+    {
+      "Route": "script.js.gz",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/wybh17yenv-pikmekbgul.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1209"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E3GthgTI2Yh9tzxIeXINTubigevUiEIfTE+U8pUfmcs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-E3GthgTI2Yh9tzxIeXINTubigevUiEIfTE+U8pUfmcs="
+        }
+      ]
+    },
+    {
+      "Route": "script.pikmekbgul.js",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/wybh17yenv-pikmekbgul.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000826446281"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1209"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E3GthgTI2Yh9tzxIeXINTubigevUiEIfTE+U8pUfmcs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"n6Bo6aNXFO2CfJrTXFiwX7szIr+2cRVI0LJCmOVb+zM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pikmekbgul"
+        },
+        {
+          "Name": "label",
+          "Value": "script.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-n6Bo6aNXFO2CfJrTXFiwX7szIr+2cRVI0LJCmOVb+zM="
+        }
+      ]
+    },
+    {
+      "Route": "script.pikmekbgul.js",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3459"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"n6Bo6aNXFO2CfJrTXFiwX7szIr+2cRVI0LJCmOVb+zM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pikmekbgul"
+        },
+        {
+          "Name": "label",
+          "Value": "script.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-n6Bo6aNXFO2CfJrTXFiwX7szIr+2cRVI0LJCmOVb+zM="
+        }
+      ]
+    },
+    {
+      "Route": "script.pikmekbgul.js.gz",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/wybh17yenv-pikmekbgul.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1209"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E3GthgTI2Yh9tzxIeXINTubigevUiEIfTE+U8pUfmcs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pikmekbgul"
+        },
+        {
+          "Name": "label",
+          "Value": "script.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-E3GthgTI2Yh9tzxIeXINTubigevUiEIfTE+U8pUfmcs="
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/kgodjadgxj-pwmqewswje.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000946969697"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1055"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uInPWPJ8oiGF/hjCeDLzQlNQaRJ4EuDKCGXAAiui1cU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"eQQnFIuH+CwxLANkNIdyzoZmHufu6dWqbyw2BI6e/kw=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eQQnFIuH+CwxLANkNIdyzoZmHufu6dWqbyw2BI6e/kw="
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2845"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eQQnFIuH+CwxLANkNIdyzoZmHufu6dWqbyw2BI6e/kw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eQQnFIuH+CwxLANkNIdyzoZmHufu6dWqbyw2BI6e/kw="
+        }
+      ]
+    },
+    {
+      "Route": "style.css.gz",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/kgodjadgxj-pwmqewswje.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1055"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uInPWPJ8oiGF/hjCeDLzQlNQaRJ4EuDKCGXAAiui1cU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uInPWPJ8oiGF/hjCeDLzQlNQaRJ4EuDKCGXAAiui1cU="
+        }
+      ]
+    },
+    {
+      "Route": "style.pwmqewswje.css",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/kgodjadgxj-pwmqewswje.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000946969697"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1055"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uInPWPJ8oiGF/hjCeDLzQlNQaRJ4EuDKCGXAAiui1cU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"eQQnFIuH+CwxLANkNIdyzoZmHufu6dWqbyw2BI6e/kw=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pwmqewswje"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eQQnFIuH+CwxLANkNIdyzoZmHufu6dWqbyw2BI6e/kw="
+        }
+      ]
+    },
+    {
+      "Route": "style.pwmqewswje.css",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/wwwroot/style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2845"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eQQnFIuH+CwxLANkNIdyzoZmHufu6dWqbyw2BI6e/kw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pwmqewswje"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eQQnFIuH+CwxLANkNIdyzoZmHufu6dWqbyw2BI6e/kw="
+        }
+      ]
+    },
+    {
+      "Route": "style.pwmqewswje.css.gz",
+      "AssetFile": "/Users/mihail/Study/WebLab4/WebLab4/obj/Debug/net9.0/compressed/kgodjadgxj-pwmqewswje.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1055"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uInPWPJ8oiGF/hjCeDLzQlNQaRJ4EuDKCGXAAiui1cU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 26 Apr 2026 15:34:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pwmqewswje"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uInPWPJ8oiGF/hjCeDLzQlNQaRJ4EuDKCGXAAiui1cU="
+        }
+      ]
+    }
+  ]
+}

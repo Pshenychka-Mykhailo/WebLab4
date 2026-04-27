@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 3 - OIDC Integration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>OIDC Authentication</h1>
+        <p id="status">Checking status...</p>
+        
+        <div id="guest-actions" style="display: none;">
+            <a href="/login" class="btn">Login with Casdoor</a>
+        </div>
+
+        <div id="user-actions" style="display: none;">
+            <button onclick="toggleInfo()" class="btn btn-info">Show My Info</button>
+            <a href="/logout" class="btn btn-logout">Logout</a>
+            
+            <div id="info-box">
+                <div class="info-item"><span class="info-label">User ID (sub):</span> <span id="user-id"></span></div>
+                <div class="info-item"><span class="info-label">Username (name):</span> <span id="user-name"></span></div>
+            </div>
+
+            <div class="ws-section">
+                <h2>Real-time Crypto Prices (WebSocket + Protobuf)</h2>
+                <div class="controls">
+                    <label for="symbol-select">Subscribe to:</label>
+                    <select id="symbol-select">
+                        <option value="BTCUSDT">BTC/USDT</option>
+                        <option value="ETHUSDT">ETH/USDT</option>
+                        <option value="SOLUSDT">SOL/USDT</option>
+                        <option value="BNBUSDT">BNB/USDT</option>
+                    </select>
+                    <button id="subscribe-btn" class="btn btn-small">Subscribe</button>
+                </div>
+                <table id="price-table">
+                    <thead>
+                        <tr>
+                            <th>Symbol</th>
+                            <th>Price</th>
+                            <th>Last Update</th>
+                        </tr>
+                    </thead>
+                    <tbody id="price-body">
+                        <!-- Prices will appear here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/protobufjs@7.2.4/dist/protobuf.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
